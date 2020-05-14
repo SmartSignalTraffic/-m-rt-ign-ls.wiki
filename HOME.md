@@ -3,7 +3,7 @@
 
 # TEAM MEMBERS # 
 
-1. Sanchita Satamt   (_sanchita.j.satam@pace.edu_)
+1. Sanchita Satam   (_sanchita.j.satam@pace.edu_)
 2. Shrey Rathi       (_shrey.rathi@pace.edu_)
 3. Shraddha Thanekar (_st10828n@pace.edu_)
 4. Shreya Nipanikar  (_sn35361n@pace.edu_)
@@ -34,6 +34,10 @@ Traffic light control systems are widely used to monitor and control the flow of
 [Backlog](https://docs.google.com/spreadsheets/d/1iZoHqWmWHpV0Uyaf4455HVno88f1-9Ex/edit#gid=1009540581)
 
 # SPRINTS AND RETROSPECTIVES #
+
+[Sprint 1](https://docs.google.com/presentation/d/1nSgle3-MdAky3d9YbW3VCrwiqnhtZs_Q/edit#slide=id.p1)
+
+[Sprint 2](https://docs.google.com/presentation/d/1e__o3pOfyed34bnioASxrcE0nS4ZOe4p/edit#slide=id.p1)
 
 # DEMO #
 
