@@ -22,6 +22,31 @@ Traffic light control systems are widely used to monitor and control the flow of
  
 
 # PRESENTATION #
+
+
+# PRODUCT BACKLOG #
+
+# SPRINTS AND RETROSPECTIVES #
+
+# DEMO #
+
+# ACCEPTANCE CRITERIA #
+
+# USER STORIES #
+
+# TEST CASES #
+
+# SOURCE CODE #
+
+# COMMUNICATION #
+Slack 
+Gmail 
+Zoom
+
+# PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
+Python 
+Google Docs, Sheets 
+Git/GitHub
  
 
 
