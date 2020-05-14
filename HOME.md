@@ -15,11 +15,11 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # Architecture and Design #
 
-
 [Research Paper](https://docs.google.com/document/d/1qY2pnMxl3RtA8kw19LkbehRLk5Y7RUhOljVHByo1VgA/edit?ts=5eb78a61)
 
 # User Manual #
  
+[User Manual](https://docs.google.com/document/d/1TZ8OerlzJHrsSg-ixcphoA4_xhK8NEE6/edit#heading=h.gjdgxs)
 
 # PRESENTATION #
 
@@ -37,23 +37,32 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # DEMO #
 
+[Project Demo](https://drive.google.com/drive/folders/131TFH6xHfhr7I5Mee63pelBFUrbF0WNy)
+
 # ACCEPTANCE CRITERIA #
+
+[Criteria](https://docs.google.com/document/d/139QTLaViWwBKCjjrEDOr5ayuetO-JVvs/edit#heading=h.gjdgxs)
 
 # USER STORIES #
 
+[User Stories](https://docs.google.com/spreadsheets/d/15KMP5tjnzubw1ZCFyfbLq65uUdrcSAT4/edit#gid=1491059571)
+
 # TEST CASES #
+
+[Test Cases](https://docs.google.com/spreadsheets/d/1cg4lQfl3XMEDVqR8H9m53Xup4-Fje04c/edit?dls=true#gid=1767061256)
 
 # SOURCE CODE #
 
 # COMMUNICATION #
-Slack, 
-Gmail, 
-Zoom.
+
+* Slack
+* Gmail
+* Zoom
 
 # PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
-Python, 
-Google Docs, Sheets 
-Git/GitHub
+* Python
+* Google Docs, Sheets 
+* Git/GitHub
  
 
 
