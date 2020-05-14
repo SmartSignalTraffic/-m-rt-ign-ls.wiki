@@ -39,12 +39,12 @@ Traffic light control systems are widely used to monitor and control the flow of
 # SOURCE CODE #
 
 # COMMUNICATION #
-Slack 
-Gmail 
-Zoom
+Slack, 
+Gmail, 
+Zoom.
 
 # PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
-Python 
+Python, 
 Google Docs, Sheets 
 Git/GitHub
  
