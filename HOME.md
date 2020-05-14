@@ -1,6 +1,6 @@
  # **SMART SIGNAL 2020 CASTPONE PROJECT** # 
 
-![*](https://drive.google.com/drive/folders/1wpbYkmesptMWgp2PyeNjM1MQN4hn5FPb)
+![*](https://dlpng.com/png/344878)
 
 
 # TEAM MEMBERS # 
