@@ -1,10 +1,19 @@
-# # **SMART SIGNAL 2020 CASTPONE PROJECT** # #
+ # **SMART SIGNAL 2020 CASTPONE PROJECT** # 
 
 
-**TEAM MEMBERS** 
+# TEAM MEMBERS # 
 
 1. Sanchita Satamt   (_sanchita.j.satam@pace.edu_)
 2. Shrey Rathi       (_shrey.rathi@pace.edu_)
 3. Shraddha Thanekar (_st10828n@pace.edu_)
 4. Shreya Nipanikar  (_sn35361n@pace.edu_)
 5. Brandon Mercedo   (_bm78739@pace.edu_)
+
+# PROJECT DESCRIPTION #
+
+Traffic light control systems are widely used to monitor and control the flow of automobiles through the junction of many roads. They aim to realize smooth motion of cars in the transportation routes. However, the synchronization of multiple traffic light systems at adjacent intersections is a complicated problem given the various parameters involved. Conventional systems do not handle variable flows approaching the junctions. In addition, the mutual interference between adjacent traffic light systems, the disparity of cars flow with time, the accidents, the passage of emergency vehicles, and the pedestrian crossing are not implemented in the existing traffic system. This leads to traffic jam and congestion. We propose a system based on Object detection using python and OpenCV, that evaluates the traffic density using image recognition and accomplishes dynamic timing slots with different levels. Moreover, through image recognition mechanism the problem of emergency vehicles stuck in the overcrowded roads can be solved.
+***
+
+
+
+***
