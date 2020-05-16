@@ -1,6 +1,6 @@
  # **SMART SIGNAL 2020 CASTPONE PROJECT** # 
 
-
+![SIGNAL](https://user-images.githubusercontent.com/62219196/82127340-b9616f80-9780-11ea-80e8-dc721c31ad32.png)
 
 # TEAM MEMBERS # 
 
