@@ -1,5 +1,7 @@
  # **SMART SIGNAL 2020 CASTPONE PROJECT** # 
 
+![](https://photos.google.com/photo/AF1QipMJ20Y2fviakoV7TTgBSpBuaaxKbCti654tIDIt)
+
 # TEAM MEMBERS # 
 
 1. Sanchita Satam   (_sanchita.j.satam@pace.edu_)
