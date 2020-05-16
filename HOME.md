@@ -71,6 +71,10 @@ Traffic light control systems are widely used to monitor and control the flow of
 * Gmail
 * Zoom
 
+# CLASS PRESENTATION #
+
+[Class Presentation](https://drive.google.com/open?id=1oil_T3Vozp_PpAFcjMvWQMvjXeDgLPtw)
+
 # PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
 * Python
 * Google Docs, Sheets 
