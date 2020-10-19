@@ -15,20 +15,29 @@
 Traffic light control systems are widely used to monitor and control the flow of automobiles through the junction of many roads. They aim to realize smooth motion of cars in the transportation routes. However, the synchronization of multiple traffic light systems at adjacent intersections is a complicated problem given the various parameters involved. Conventional systems do not handle variable flows approaching the junctions. In addition, the mutual interference between adjacent traffic light systems, the disparity of cars flow with time, the accidents, the passage of emergency vehicles, and the pedestrian crossing are not implemented in the existing traffic system. This leads to traffic jam and congestion. We propose a system based on Object detection using python and OpenCV, that evaluates the traffic density using image recognition and accomplishes dynamic timing slots with different levels. Moreover, through image recognition mechanism the problem of emergency vehicles stuck in the overcrowded roads can be solved.
 
 # Architecture and Design #
+#SEMESTER 1#
 
 [Research Paper](https://docs.google.com/document/d/1qY2pnMxl3RtA8kw19LkbehRLk5Y7RUhOljVHByo1VgA/edit?ts=5eb78a61)
+
+#SEMESTER 2#
 
 # User Manual #
  
 [User Manual](https://docs.google.com/document/d/1TZ8OerlzJHrsSg-ixcphoA4_xhK8NEE6/edit#heading=h.gjdgxs)
 
 # PRESENTATION #
-
+#SEMESTER 1#
 [Presentation 1](https://docs.google.com/presentation/d/1PjmZxp1UL98zVngzsCfsAURFX0liBsSm/edit#slide=id.p1)
 
 [Presentation 2](https://docs.google.com/presentation/d/17WHAteqOWAg7HzHnuodvs7S0-5-cTrjm/edit#slide=id.p1)
 
 [Presentation 3](https://docs.google.com/presentation/d/1uFVLmSMyLJYPhiLuXWm4s4b0RyUinRu2/edit#slide=id.p1)
+
+#Semester 2#
+
+[Presentation 1](https://drive.google.com/file/d/1oudVaRzxulOWJ4lVgtq7HJPdbMXYXt-4/view?usp=sharing)
+
+[Presentation 2](https://drive.google.com/file/d/1K1oQuDovQITnd2aqI7Dz7m1Zjyd4_ajg/view?usp=sharing)
 
 # PRODUCT BACKLOG #
 
@@ -36,6 +45,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # SPRINTS AND RETROSPECTIVES #
 
+#SEMESTER 1#
 [Sprint 1](https://docs.google.com/presentation/d/1nSgle3-MdAky3d9YbW3VCrwiqnhtZs_Q/edit#slide=id.p1)
 
 [Sprint 2](https://docs.google.com/presentation/d/1e__o3pOfyed34bnioASxrcE0nS4ZOe4p/edit#slide=id.p1)
@@ -44,9 +54,17 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 [Sprint 4](https://docs.google.com/presentation/d/1rRXWwA9R99T5twH9ZitR5WniGBXZKl50/edit#slide=id.p1)
 
-# DEMO #
+#SEMESTER 2#
+[Sprint 1]
 
+[Sprint 2]
+
+# DEMO #
+#SEMESTER 1#
 [Project Demo](https://drive.google.com/drive/folders/131TFH6xHfhr7I5Mee63pelBFUrbF0WNy)
+
+#SEMESTER 2#
+[Project Demo]
 
 # ACCEPTANCE CRITERIA #
 
@@ -73,7 +91,14 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # Video Presentation #
 
+#SEMESTER 1#
+
 [Video Presentation](https://drive.google.com/open?id=1oil_T3Vozp_PpAFcjMvWQMvjXeDgLPtw)
+
+#SEMESTER 2#
+[Video Presentation 1](https://drive.google.com/file/d/1QADh_Kq4FpvAmgOjOhgZN5uy9oe5ar96/view?usp=sharing)
+
+[Video Presentation 2](https://drive.google.com/file/d/1ehTptRkK4vVgd-mNTr1RIEJQ5AZqBheh/view?usp=sharing)
 
 # PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
 * Python
