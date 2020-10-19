@@ -16,25 +16,27 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # Architecture and Design #
 
-# SEMESTER 1
+ ## SEMESTER 1
 
 [Research Paper](https://docs.google.com/document/d/1qY2pnMxl3RtA8kw19LkbehRLk5Y7RUhOljVHByo1VgA/edit?ts=5eb78a61)
 
-#SEMESTER 2#
+## SEMESTER 2
 
 # User Manual #
  
 [User Manual](https://docs.google.com/document/d/1TZ8OerlzJHrsSg-ixcphoA4_xhK8NEE6/edit#heading=h.gjdgxs)
 
 # PRESENTATION #
-#SEMESTER 1#
+
+##SEMESTER 1
+
 [Presentation 1](https://docs.google.com/presentation/d/1PjmZxp1UL98zVngzsCfsAURFX0liBsSm/edit#slide=id.p1)
 
 [Presentation 2](https://docs.google.com/presentation/d/17WHAteqOWAg7HzHnuodvs7S0-5-cTrjm/edit#slide=id.p1)
 
 [Presentation 3](https://docs.google.com/presentation/d/1uFVLmSMyLJYPhiLuXWm4s4b0RyUinRu2/edit#slide=id.p1)
 
-#Semester 2#
+##Semester 2
 
 [Presentation 1](https://drive.google.com/file/d/1oudVaRzxulOWJ4lVgtq7HJPdbMXYXt-4/view?usp=sharing)
 
@@ -42,7 +44,10 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # PRODUCT BACKLOG #
 
+##SEMESTER 1
 [Backlog](https://docs.google.com/spreadsheets/d/1iZoHqWmWHpV0Uyaf4455HVno88f1-9Ex/edit#gid=1009540581)
+
+##SEMESTER 2 
 
 # SPRINTS AND RETROSPECTIVES #
 
@@ -56,7 +61,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 [Sprint 4](https://docs.google.com/presentation/d/1rRXWwA9R99T5twH9ZitR5WniGBXZKl50/edit#slide=id.p1)
 
-#SEMESTER 2#
+##SEMESTER 2
 
 [Sprint 1]
 
@@ -64,30 +69,45 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # DEMO #
 
-#SEMESTER 1#
+##SEMESTER 1
 
 [Project Demo](https://drive.google.com/drive/folders/131TFH6xHfhr7I5Mee63pelBFUrbF0WNy)
 
-#SEMESTER 2#
+##SEMESTER 2
 
 [Project Demo]
 
 # ACCEPTANCE CRITERIA #
 
+##SEMESTER 1
+
 [Criteria](https://docs.google.com/document/d/139QTLaViWwBKCjjrEDOr5ayuetO-JVvs/edit#heading=h.gjdgxs)
+
+##SEMESTER 2
 
 # USER STORIES #
 
+##SEMESTER 1
+
 [User Stories](https://docs.google.com/spreadsheets/d/15KMP5tjnzubw1ZCFyfbLq65uUdrcSAT4/edit#gid=1491059571)
+
+##SEMESTER 2
 
 # TEST CASES #
 
+##SEMESTER 1
+
 [Test Cases](https://docs.google.com/spreadsheets/d/1cg4lQfl3XMEDVqR8H9m53Xup4-Fje04c/edit?dls=true#gid=1767061256)
+
+##SEMESTER 2
 
 # SOURCE CODE #
 
+##SEMESTER 1
+
 [Source Code](https://docs.google.com/document/d/1M9XQdQ_mSWKleEAWGczMn83OBiGQkvv2/edit)
 
+##SEMESTER 2
 
 # COMMUNICATION #
 
@@ -97,11 +117,11 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # Video Presentation #
 
-#SEMESTER 1#
+##SEMESTER 1
 
 [Video Presentation](https://drive.google.com/open?id=1oil_T3Vozp_PpAFcjMvWQMvjXeDgLPtw)
 
-#SEMESTER 2#
+##SEMESTER 2
 
 [Video Presentation 1](https://drive.google.com/file/d/1QADh_Kq4FpvAmgOjOhgZN5uy9oe5ar96/view?usp=sharing)
 
@@ -111,6 +131,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 * Python
 * Google Docs, Sheets 
 * Git/GitHub
+*OpenCV
  
 
 
