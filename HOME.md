@@ -8,11 +8,11 @@
 2. Shrey Rathi       (_shrey.rathi@pace.edu_)
 3. Shraddha Thanekar (_st10828n@pace.edu_)
 4. Shreya Nipanikar  (_sn35361n@pace.edu_)
-5. Brandon Mercedo   (_bm78739@pace.edu_)
+
 
 # PROJECT DESCRIPTION #
 
-Traffic light control systems are widely used to monitor and control the flow of automobiles through the junction of many roads. They aim to realize smooth motion of cars in the transportation routes. However, the synchronization of multiple traffic light systems at adjacent intersections is a complicated problem given the various parameters involved. Conventional systems do not handle variable flows approaching the junctions. In addition, the mutual interference between adjacent traffic light systems, the disparity of cars flow with time, the accidents, the passage of emergency vehicles, and the pedestrian crossing are not implemented in the existing traffic system. This leads to traffic jam and congestion. We propose a system based on Object detection using python and OpenCV, that evaluates the traffic density using image recognition and accomplishes dynamic timing slots with different levels. Moreover, through image recognition mechanism the problem of emergency vehicles stuck in the overcrowded roads can be solved.
+Traffic light control systems are widely used to monitor and control the flow of automobiles through the junction of many roads. They aim to realize the smooth motion of cars in transportation routes. However, the synchronization of multiple traffic light systems at adjacent intersections is a complicated problem given the various parameters involved. Conventional systems do not handle variable flows approaching the junctions. In addition, the mutual interference between adjacent traffic light systems, the disparity of cars flow with time, the accidents, the passage of emergency vehicles, and the pedestrian crossing are not implemented in the existing traffic system. This leads to traffic jams and congestion. We propose a system based on Object detection using Python and OpenCV, that evaluates the traffic density using image recognition and accomplishes dynamic timing slots with different levels. Moreover, through an image recognition mechanism, the problem of emergency vehicles stuck in the overcrowded roads can be solved.
 
 # Architecture and Design #
 
@@ -127,7 +127,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 [Video Presentation 2](https://drive.google.com/file/d/1ehTptRkK4vVgd-mNTr1RIEJQ5AZqBheh/view?usp=sharing)
 
-# PROGRAMMING LANGUAGES , SCRIPTS AND TOOLS #
+# PROGRAMMING LANGUAGES, SCRIPTS AND TOOLS #
 * Python
 * Google Docs, Sheets 
 * Git/GitHub
