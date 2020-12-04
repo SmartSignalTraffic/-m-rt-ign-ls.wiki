@@ -16,6 +16,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 # Architecture and Design #
 [System Architecture](https://drive.google.com/file/d/13IEfG3syR_K6aRLIgbGDAxBCkBGZLy0D/view?usp=sharing)
+
 [Flow Chart](https://drive.google.com/file/d/1ehd-6U9y1Rn01rJ8k97h23W5BHNVOnwj/view?usp=sharing)
 
  ## SEMESTER 1
