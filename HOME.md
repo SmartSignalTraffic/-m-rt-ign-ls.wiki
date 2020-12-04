@@ -30,7 +30,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 ## SEMESTER 1
 
-[Presentation 1](https://docs.google.com/presentation/d/1PjmZxp1UL98zVngzsCfsAURFX0liBsSm/edit#slide=id.p1)
+[Presentation 1](https://drive.google.com/file/d/1PjmZxp1UL98zVngzsCfsAURFX0liBsSm/view?usp=sharing)
 
 [Presentation 2](https://docs.google.com/presentation/d/17WHAteqOWAg7HzHnuodvs7S0-5-cTrjm/edit#slide=id.p1)
 
