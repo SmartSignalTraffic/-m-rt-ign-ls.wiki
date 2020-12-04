@@ -141,11 +141,13 @@ Traffic light control systems are widely used to monitor and control the flow of
 * Git/GitHub
 * NumPy
 * Webcam
-* Git/GitHub
-* Git/GitHub
-* Git/GitHub
-* Git/GitHub
-* Git/GitHub
+* HTML/CSS
+* BootStrap
+* Iframe
+* Rep.it
+* GoogleColab
+* TensorFlow
+* Tensorboard
 
 
  
