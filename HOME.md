@@ -137,9 +137,17 @@ Traffic light control systems are widely used to monitor and control the flow of
 # PROGRAMMING LANGUAGES, SCRIPTS AND TOOLS #
 * Python
 * Google Docs, Sheets 
+* Open CV
 * Git/GitHub
-*OpenCV
-*
+* NumPy
+* Webcam
+* Git/GitHub
+* Git/GitHub
+* Git/GitHub
+* Git/GitHub
+* Git/GitHub
+
+
  
 
 
