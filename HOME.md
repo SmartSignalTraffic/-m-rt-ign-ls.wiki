@@ -59,6 +59,7 @@ Traffic light control systems are widely used to monitor and control the flow of
 [Criteria](https://docs.google.com/document/d/139QTLaViWwBKCjjrEDOr5ayuetO-JVvs/edit#heading=h.gjdgxs)
 
 ## SEMESTER 2
+[Criterias, Stories, Backlogs](https://docs.google.com/presentation/d/1McY3VNfHhrx0wR_7UuMzqdaE_XdkJT37_Cxi6ZLZXGg/edit?usp=sharing)
 
 # SPRINTS AND RETROSPECTIVES #
 
