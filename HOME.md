@@ -60,8 +60,6 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 ## SEMESTER 2
 
-## SEMESTER 2 
-
 # SPRINTS AND RETROSPECTIVES #
 
 ## SEMESTER 1
