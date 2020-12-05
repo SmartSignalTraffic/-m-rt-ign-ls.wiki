@@ -21,11 +21,9 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 [Flow Chart](https://drive.google.com/file/d/146C8fCctlt3_ty1o1hLc47JBFyOPtvgk/view?usp=sharing)
 
- ## SEMESTER 1
+ ## TECHNICAL PAPER
 
 [Research Paper](https://drive.google.com/file/d/1GfeMxiwPVKZ_LEJ73l6o8EH3Vjd0KyRn/view?usp=sharing)
-
-## SEMESTER 2
 
 # User Manual #
  
