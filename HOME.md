@@ -51,10 +51,16 @@ Traffic light control systems are widely used to monitor and control the flow of
 
 [Presentation 4](https://drive.google.com/file/d/1n52BwuW2Y2PlSEea5xT4rjLb4MgzaiyP/view?usp=sharing)
 
-# PRODUCT BACKLOG #
+# PRODUCT BACKLOG, USER STORIES, ACCEPTANCE CRITERIA #
 
 ## SEMESTER 1
 [Backlog](https://docs.google.com/spreadsheets/d/1iZoHqWmWHpV0Uyaf4455HVno88f1-9Ex/edit#gid=1009540581)
+
+[User Stories](https://docs.google.com/spreadsheets/d/15KMP5tjnzubw1ZCFyfbLq65uUdrcSAT4/edit#gid=1491059571)
+
+[Criteria](https://docs.google.com/document/d/139QTLaViWwBKCjjrEDOr5ayuetO-JVvs/edit#heading=h.gjdgxs)
+
+## SEMESTER 2
 
 ## SEMESTER 2 
 
@@ -89,20 +95,6 @@ Traffic light control systems are widely used to monitor and control the flow of
 ## SEMESTER 2
 
 [Project Demo]
-
-# ACCEPTANCE CRITERIA #
-
-## SEMESTER 1
-
-[Criteria](https://docs.google.com/document/d/139QTLaViWwBKCjjrEDOr5ayuetO-JVvs/edit#heading=h.gjdgxs)
-
-## SEMESTER 2
-
-# USER STORIES #
-
-## SEMESTER 1
-
-[User Stories](https://docs.google.com/spreadsheets/d/15KMP5tjnzubw1ZCFyfbLq65uUdrcSAT4/edit#gid=1491059571)
 
 ## SEMESTER 2
 
